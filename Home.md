@@ -9,5 +9,5 @@
 |---|---|---|
 |glove.840B.300d|/|/|
 |glove.twitter.27B.200d|/|/|
-## First PCA-direction
+## First PCA direction
 ## 2-Means
