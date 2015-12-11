@@ -67,3 +67,12 @@
 117
 115
 115
+
+* 10 tables:
+ * 22873 probes
+ * average total query time: 0.0286515
+ * average lsh time: 0.00243888
+ * average hash table time: 0.0055679
+ * average distance time: 0.0157053
+ * average number of candidates: 108373
+ * average number of unique candidates: 97005.1
