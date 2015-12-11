@@ -24,6 +24,7 @@
 * Dataset: glove.840B.300d
 * Without re-centering:
   * 762851 non-empty bins
+  * sum of squares of sizes: 16860184
   * top 20 bins:
 3634
 3302
@@ -47,6 +48,7 @@
 604
 * With re-centering:
   * 866497 non-empty bins
+  * sum of squares of sizes: 4422522
   * top 20 bins: 306
 260
 233
