@@ -8,7 +8,7 @@
 |dataset|un-normalized|normalized|
 |---|---|---|
 |glove.840B.300d|/0.5|/0.5|
-|glove.twitter.27B.200d|/0.5|/0.5|
+|glove.twitter.27B.200d|0.642/0.5|/0.5|
 ## First PCA direction
 |dataset|un-normalized|normalized|
 |---|---|---|
