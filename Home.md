@@ -15,10 +15,16 @@
 |glove.840B.300d|/0.5|/0.5|
 |glove.twitter.27B.200d|/0.5|/0.5|
 ## 2-Means
+|dataset|un-normalized|normalized|
+|---|---|---|
+|glove.840B.300d|/|/|
+|glove.twitter.27B.200d|/|/|
 
 # Tree of cross-polytopes
-Dataset: glove.840B.300d
-Without re-centering: 762851 non-empty bins, top 20 bins:
+* Dataset: glove.840B.300d
+* Without re-centering:
+  * 762851 non-empty bins
+  * top 20 bins:
 3634
 3302
 2880
@@ -40,7 +46,3 @@ Without re-centering: 762851 non-empty bins, top 20 bins:
 613
 604
 
-|dataset|un-normalized|normalized|
-|---|---|---|
-|glove.840B.300d|/|/|
-|glove.twitter.27B.200d|/|/|
