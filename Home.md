@@ -2,4 +2,4 @@
 |dataset|un-normalized|normalized|
 |---|---|---|
 |glove.840B.300d|0.859/0.848|0.783/0.633|
-|glove.twitter.27B.200d|0.829|0.555|
+|glove.twitter.27B.200d|0.829|0.722/0.555|
