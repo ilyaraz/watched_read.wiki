@@ -4,7 +4,7 @@
 |---|---|---|
 |glove.840B.300d|0.859/0.848|0.783/0.633|
 |glove.twitter.27B.200d|0.850/0.829|0.722/0.555|
-|MNIST||/0.587|
+|MNIST||0.904/0.587|
 ## Random projections
 |dataset|un-normalized|normalized|
 |---|---|---|
